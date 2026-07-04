@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+
+:root {
+  --bg-night: #17120d;
+  --panel-wood: #241b13;
+  --panel-wood-light: #2f2519;
+  --brass: #c6963b;
+  --brass-bright: #e8b85c;
+  --ember: #c1432b;
+  --parchment: #f3e9d6;
+  --parchment-muted: #b8a88c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-night);
+  color: var(--parchment);
+  font-family: "Inter", sans-serif;
+}
+
+.font-display {
+  font-family: "Fraunces", serif;
+}
+
+.text-neon {
+  text-shadow:
+    0 0 8px rgba(232, 184, 92, 0.45),
+    0 0 26px rgba(198, 150, 58, 0.3);
+}
